@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fallout4 website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="head-left">
+                <img src="logo1.png" alt="logo1">
+                <button>Products</button>
+            </div>
+            <div class="head-right">
+                <p> <a href="#REGISTER">REGISTER</a></p>
+                <p> <a href="#">VAULT<i class="fas fa-caret-down"></i></a></p>
+
+                <div class="dropdown_menu">
+                    <ul>
+                        <li><a href="#">VAULT-TEC</a></li>
+                        <li><a href="#">VAULT 101</a></li>
+                        <li><a href="#">VAULT 111</a></li>
+                        <li><a href="#">VAULT 76</a></li>
+                    </ul>
+                </div>
+                <p> <a href="#ABOUT">ABOUT</a></p>
+                <p> <a href="#">SERVICES</i></a></p>
+                <p> <a href="#">CONTACT</a></p>
+            </div>
+        </header>
+
+        <section class="fallout-section autoBlur">
+            <div></div>
+            <div class="fallout-vid">
+                <video loop autoplay muted playsinline class="fallout-video">
+                    <source src="videos/fvideo_compressed.mp4" type="video/mp4">
+                </video>
+
+                <div class="fallout-info">
+                    <h1>Fallout 4</h1>
+                    <p>Experience the epic open-world adventure in Fallout 4, where every choice shapes your destiny in
+                        a post-apocalyptic wasteland.</p>
+                    <button>Watch Trailer</button>
+                </div>
+
+                <div class="next-btn">
+                    Next
+                </div>
+
+            </div>
+            <section id="ABOUT"></section>
+        </section>
+        <section id="about" class="about-section">
+            <div class="autoBlur">
+                <h1>Survive.Rebulid.<br>Reshape the Wasteland.</h1>
+            </div>
+
+
+            <div class="image-box">
+                <img src="entrance.webp" alt="about-image">
+            </div>
+
+
+
+            <h4>Bethesda Game Studios, the award-winning creators of Fallout 3 and The Elder Scrolls V: Skyrim</h4>
+            <h5> Welcome you to the world of Fallout 4 their most ambitious game ever, and the next generation of
+                open-world gaming.</h5>
+        </section>
+        <section class="info-section">
+            <h3>Into the Metagame Layer </h3>
+            <p></p>
+            <div class="info-cards">
+                <div class="card">
+
+                    <p><b>As the sole survivor of Vault 111, you enter a world destroyed by nuclear war. Every second is
+                            a fight for survival, and every choice is yours. Only you can rebuild and determine the fate
+                            of the Wasteland. Welcome home.</b></p>
+                    <img src="giphy.gif" alt="giphy">
+
+                    <button>COMING SOON</button>
+                </div>
+                <div class="card">
+
+
+                    <img src="Monster Fallout GIF by Bethesda.gif" alt="giphy">
+
+                    <button>COMING SOON</button>
+
+                </div>
+                <div class="card">
+                    <img src="fallout 4 GIF.gif" alt="giphy">
+                </div>
+                <div class="card">
+                    <img src="Fallout Vault GIF by Bethesda.gif" alt="giphy">
+                </div>
+
+            </div>
+        </section>
+
+        <div class="container2">
+            <div class="form-box">
+                <section id="REGISTER"></section>
+                <h1 id="title">Sign Up</h1>
+                <form>
+                    <div class="input-group">
+                        <div class="input-field" id="nameField">
+                            <input type="text" placeholder="Username">
+                        </div>
+                        <div class="input-group">
+                            <div class="input-field">
+                                <input type="email" placeholder="Email">
+                            </div>
+                            <div class="input-group">
+                                <div class="input-field">
+                                    <input type="password" placeholder="Password">
+                                </div>
+                                <p>Lost password? <a href="#">Click Here.</a></p>
+
+                                <div class="btn-field">
+                                    <button type="button" id="signupBtn">Sign up</button>
+                                    <button type="button" id="signinBtn" class="disable">Sign in</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div>
+                <footer class="footer">
+
+                    <p>© 2024 Bethesda Softworks LLC, a ZeniMax Media company. All Rights Reserved.</p>
+                    <ul>
+                        <li><a href="#"><i class='bx bxl-youtube'></i></a></li>
+                        <li><a href="#"><i class='bx bxl-twitter'></i></a></li>
+                        <li><a href="#"><i class='bx bxl-github'></i></a></li>
+                        <li><a href="#"><i class='bx bxl-linkedin-square'></i></a></li>
+                    </ul>
+                    <p>Privacy Policy</p>
+                </footer>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script>
+        let signupBtn = document.getElementById('signupBtn');
+        let signinBtn = document.getElementById('signinBtn');
+        let nameField = document.getElementById('nameField');
+        let title = document.getElementById('title');
+
+        signinBtn.onclick = function () {
+            nameField.style.maxHeight = "0";
+            title.innerHTML = "Sign In";
+            signupBtn.classList.add("disable");
+            signinBtn.classList.remove("disable");
+        }
+        signupBtn.onclick = function () {
+            nameField.style.maxHeight = "60px";
+            title.innerHTML = "Sign Up";
+            signupBtn.classList.remove("disable");
+            signinBtn.classList.add("disable");
+        }
+    </script>
+    <script src="app.js"></script>
+</body>
+
+</html>
